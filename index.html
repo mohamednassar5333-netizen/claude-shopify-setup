@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Connect Claude to Shopify &mdash; Theme Edit Workflow</title>
+</head>
+<body style="font-family: Georgia, 'Times New Roman', serif; max-width: 820px; margin: 0 auto; padding: 40px 20px; color: #1a1a2e; line-height: 1.7; background: #ffffff;">
+
+<!-- TOP IG BAR -->
+<div style="text-align: center; padding: 14px 20px; background: #0d2137; border-radius: 8px; margin-bottom: 24px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Follow the mentors on Instagram</p>
+  <p style="margin: 8px 0 0; font-size: 14px; color: white;">
+    <a href="https://www.instagram.com/mohamednassarr88/" target="_blank" rel="noopener" style="color: white; text-decoration: none; border-bottom: 1px solid #26a69a; padding-bottom: 2px; margin: 0 12px;">@mohamednassarr88</a>
+    <span style="color: #455a64;">&nbsp;&bull;&nbsp;</span>
+    <a href="https://www.instagram.com/growwithessam/" target="_blank" rel="noopener" style="color: white; text-decoration: none; border-bottom: 1px solid #26a69a; padding-bottom: 2px; margin: 0 12px;">@growwithessam</a>
+  </p>
+</div>
+
+<!-- COVER -->
+<div style="text-align: center; padding: 50px 20px; border-bottom: 4px solid #0d2137;">
+  <p style="font-size: 13px; letter-spacing: 6px; color: #26a69a; text-transform: uppercase; margin: 0 0 12px;">Profit Lab Agency &mdash; Tutorial</p>
+  <h1 style="font-size: 34px; font-weight: 700; color: #0d2137; margin: 0 0 8px; letter-spacing: 1px;">CONNECT CLAUDE TO SHOPIFY</h1>
+  <h1 style="font-size: 22px; font-weight: 400; color: #455a64; margin: 0 0 20px; letter-spacing: 1px; font-style: italic;">to run theme edits with one prompt</h1>
+  <div style="width: 60px; height: 3px; background: #26a69a; margin: 0 auto 20px;"></div>
+  <p style="font-size: 15px; color: #555; font-style: italic; margin: 0;">A 5-step setup. Once. Then you ship theme changes by chat.</p>
+</div>
+
+<br>
+
+<!-- WHY -->
+<div style="background: #f7f9fb; border-left: 4px solid #26a69a; padding: 20px 24px; margin-bottom: 32px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Why this workflow</p>
+  <p style="margin: 10px 0 0; font-size: 14px; color: #444; line-height: 1.7;">Stop opening the theme editor for every tweak. Once Claude has a Shopify access token with theme scopes, you can say <em>"add an FAQ section to the maggrip product page"</em> or <em>"change the homepage hero CTA to red"</em> and Claude reads, edits, and uploads the theme files directly through the Admin API. <strong>5 minutes of setup, then permanent.</strong></p>
+</div>
+
+<!-- WHAT YOU GET -->
+<p style="margin: 24px 0 12px; font-size: 12px; letter-spacing: 3px; color: #c62828; text-transform: uppercase; font-weight: 700;">What you'll have when done</p>
+<table style="width: 100%; border-collapse: separate; border-spacing: 8px; margin-bottom: 32px;">
+  <tr>
+    <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 14px; border-radius: 6px; vertical-align: top; width: 33%;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">A custom app</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.5;">Installed inside your Shopify admin, scoped only to what Claude needs.</p>
+    </td>
+    <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 14px; border-radius: 6px; vertical-align: top; width: 33%;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">An Admin API token</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.5;">Long-lived, copy-paste once. Lives in Claude's environment, never re-typed.</p>
+    </td>
+    <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 14px; border-radius: 6px; vertical-align: top; width: 33%;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">Theme edits by chat</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.5;">Read, edit, replace any liquid/JSON file from a Claude prompt. No theme editor.</p>
+    </td>
+  </tr>
+</table>
+
+<!-- ============================================ -->
+<!-- STEP 1 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #26a69a; padding: 22px 26px; margin-bottom: 14px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Step 01 &bull; Shopify Admin</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Enable custom-app development in your store</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">Inside your Shopify admin:</p>
+  <ol style="margin: 0; padding-left: 20px; font-size: 14px; color: #444; line-height: 1.8;">
+    <li><strong>Settings</strong> &rarr; <strong>Apps and sales channels</strong></li>
+    <li>Click <strong>Develop apps</strong> (top-right link)</li>
+    <li>If it's the first time: click <strong>"Allow custom app development"</strong> &mdash; only the store owner can do this once per shop</li>
+  </ol>
+  <div style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
+    <p style="margin: 0; font-size: 12px; color: #c62828; line-height: 1.6;"><strong>Heads up:</strong> custom-app development is a one-way switch &mdash; once enabled, you can't turn it back off. That's normal &mdash; nothing else changes for your store.</p>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- STEP 2 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #26a69a; padding: 22px 26px; margin-bottom: 14px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Step 02 &bull; Create the App</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Create a new custom app called "Claude Theme Bot"</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">Click <strong>Create an app</strong>, then:</p>
+  <table style="width: 100%; border-collapse: separate; border-spacing: 8px;">
+    <tr>
+      <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 12px 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+        <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">App name</p>
+        <p style="margin: 6px 0 0; font-family: 'Courier New', monospace; font-size: 13px; color: #0d2137;">Claude Theme Bot</p>
+      </td>
+      <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 12px 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+        <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">App developer</p>
+        <p style="margin: 6px 0 0; font-family: 'Courier New', monospace; font-size: 13px; color: #0d2137;">Your own admin user</p>
+      </td>
+    </tr>
+  </table>
+  <p style="margin: 14px 0 0; font-size: 13px; color: #555; line-height: 1.6; font-style: italic;">Click <strong>Create app</strong>. You'll land on the app's overview page with empty access scopes &mdash; that's the next step.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- STEP 3 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #26a69a; padding: 22px 26px; margin-bottom: 14px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Step 03 &bull; API Scopes</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Give the app the exact scopes Claude needs</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">Click <strong>Configure Admin API scopes</strong> and tick the following. Don't tick <em>everything</em> &mdash; only what's listed below. Smaller scope = safer token.</p>
+
+  <p style="margin: 14px 0 8px; font-size: 11px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">Required scopes</p>
+  <table style="width: 100%; border-collapse: collapse; border: 1px solid #e0e0e0; margin-bottom: 14px;">
+    <thead>
+      <tr style="background: #f7f9fb;">
+        <th style="padding: 10px 14px; text-align: left; font-size: 11px; letter-spacing: 2px; color: #0d2137; border-bottom: 2px solid #0d2137; text-transform: uppercase;">Scope</th>
+        <th style="padding: 10px 14px; text-align: left; font-size: 11px; letter-spacing: 2px; color: #0d2137; border-bottom: 2px solid #0d2137; text-transform: uppercase;">Why Claude needs it</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">read_themes</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">List your themes &amp; pull any liquid/JSON file</td>
+      </tr>
+      <tr style="background: #fafafa;">
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">write_themes</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Push edited section / template files back into the live theme</td>
+      </tr>
+      <tr>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">read_products</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Read product titles, descriptions, images for context</td>
+      </tr>
+      <tr style="background: #fafafa;">
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">write_products</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Update descriptions / metafields when you ask Claude to rewrite copy</td>
+      </tr>
+      <tr>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">read_content</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Pages, blog posts, articles &mdash; needed when editing content templates</td>
+      </tr>
+      <tr style="background: #fafafa;">
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">write_content</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Edit those same pages when asked</td>
+      </tr>
+      <tr>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">read_files</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Browse uploaded media (CDN URLs) so Claude can re-use existing imagery</td>
+      </tr>
+      <tr style="background: #fafafa;">
+        <td style="padding: 10px 14px; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828; font-weight: 700;">write_files</td>
+        <td style="padding: 10px 14px; font-size: 13px; color: #555; line-height: 1.5;">Upload new images / videos referenced in landing-page edits</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="margin: 14px 0 8px; font-size: 11px; letter-spacing: 2px; color: #777; text-transform: uppercase; font-weight: 700;">Optional &mdash; only if you want Claude to do more</p>
+  <table style="width: 100%; border-collapse: collapse; border: 1px solid #e0e0e0;">
+    <tbody>
+      <tr>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #455a64; font-weight: 700;">read_orders, write_orders</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Order tagging, custom fulfillment automations</td>
+      </tr>
+      <tr style="background: #fafafa;">
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #455a64; font-weight: 700;">read_customers, write_customers</td>
+        <td style="padding: 10px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #555; line-height: 1.5;">Customer segmentation / metafield writes</td>
+      </tr>
+      <tr>
+        <td style="padding: 10px 14px; font-family: 'Courier New', monospace; font-size: 12px; color: #455a64; font-weight: 700;">read_inventory, write_inventory</td>
+        <td style="padding: 10px 14px; font-size: 13px; color: #555; line-height: 1.5;">Stock-level checks for sell-through automations</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="margin: 14px 0 0; font-size: 13px; color: #555; line-height: 1.6;">Click <strong>Save</strong> at the bottom of the scope panel.</p>
+</div>
+
+<!-- ============================================ -->
+<!-- STEP 4 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #26a69a; padding: 22px 26px; margin-bottom: 14px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Step 04 &bull; Redirect URL</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Configure the redirect URL (token-issue callback)</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">In the same app, switch from the <strong>Configuration</strong> tab to <strong>Configure Storefront API access</strong> &mdash; or open the <strong>App URL / Allowed redirection URL</strong> section. Add the following:</p>
+
+  <table style="width: 100%; border-collapse: separate; border-spacing: 8px;">
+    <tr>
+      <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 12px 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+        <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">App URL</p>
+        <p style="margin: 6px 0 0; font-family: 'Courier New', monospace; font-size: 12px; color: #0d2137; word-break: break-all;">https://your-domain.com/auth</p>
+        <p style="margin: 4px 0 0; font-size: 11px; color: #777; font-style: italic;">Even if you don't host an app &mdash; any HTTPS placeholder works</p>
+      </td>
+      <td style="background: #f7f9fb; border: 1px solid #e0e0e0; padding: 12px 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+        <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">Allowed redirection URL</p>
+        <p style="margin: 6px 0 0; font-family: 'Courier New', monospace; font-size: 12px; color: #0d2137; word-break: break-all;">https://your-domain.com/auth/callback</p>
+        <p style="margin: 4px 0 0; font-size: 11px; color: #777; font-style: italic;">Where Shopify hands back the access token after install</p>
+      </td>
+    </tr>
+  </table>
+
+  <div style="background: #f0f9f8; border: 1px solid #b3dad6; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
+    <p style="margin: 0; font-size: 12px; color: #0d2137; line-height: 1.7;"><strong>Note:</strong> for a private custom app you don't need an OAuth dance &mdash; you'll grab the token directly in Step 5. The redirect URL is just there so Shopify will accept the install. Use any HTTPS URL you control (or a Vercel placeholder). For a public/distributed app via Partners, this URL is where the OAuth callback fires <code style="background: white; padding: 1px 4px; border-radius: 3px;">?code=...&amp;shop=...</code> and you'd exchange that <code style="background: white; padding: 1px 4px; border-radius: 3px;">code</code> for the long-lived token.</p>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- STEP 5 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #26a69a; padding: 22px 26px; margin-bottom: 14px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Step 05 &bull; Install &amp; Token</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Install the app &amp; copy the Admin API access token</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">Back on the app overview page:</p>
+  <ol style="margin: 0 0 12px; padding-left: 20px; font-size: 14px; color: #444; line-height: 1.8;">
+    <li>Click <strong>Install app</strong> (top-right) &rarr; <strong>Install</strong> on the confirmation modal</li>
+    <li>Shopify generates an <strong>Admin API access token</strong> &mdash; reveal it once. It starts with <code style="background: #f7f9fb; padding: 2px 6px; border-radius: 3px; font-family: 'Courier New', monospace; font-size: 12px; color: #c62828;">shpat_...</code></li>
+    <li><strong>Copy it now &mdash; it shows only once.</strong> If you lose it, you uninstall and re-install to regenerate.</li>
+  </ol>
+  <div style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 12px 16px; border-radius: 6px; margin-top: 14px;">
+    <p style="margin: 0; font-size: 12px; color: #c62828; line-height: 1.6;"><strong>Treat this token like a password.</strong> Anyone with it can read &amp; write to your store at the scopes you granted. Never paste it into Slack, Telegram, or a public repo.</p>
+  </div>
+</div>
+
+<!-- ============================================ -->
+<!-- STEP 6 -->
+<!-- ============================================ -->
+
+<div style="background: #fff; border: 1px solid #e0e0e0; border-left: 4px solid #c62828; padding: 22px 26px; margin-bottom: 32px; border-radius: 6px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 3px; color: #c62828; text-transform: uppercase; font-weight: 700;">Step 06 &bull; Plug Into Claude</p>
+  <h3 style="margin: 6px 0 10px; font-size: 19px; color: #0d2137; font-weight: 700;">Hand the token to Claude &mdash; one .env line</h3>
+  <p style="margin: 0 0 12px; font-size: 14px; color: #444; line-height: 1.7;">Add the token to Claude's environment file (or to whatever script wraps the Admin API):</p>
+
+  <pre style="background: #0d2137; color: #b9f6ca; padding: 16px 20px; border-radius: 6px; font-family: 'Courier New', monospace; font-size: 13px; line-height: 1.7; overflow-x: auto; margin: 0 0 14px;">SHOPIFY_STORE_URL=your-store.myshopify.com
+SHOPIFY_ACCESS_TOKEN=shpat_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+SHOPIFY_API_VERSION=2024-01</pre>
+
+  <p style="margin: 14px 0 8px; font-size: 11px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">First test &mdash; ask Claude to list your themes</p>
+  <pre style="background: #f7f9fb; border: 1px solid #e0e0e0; color: #0d2137; padding: 14px 18px; border-radius: 6px; font-family: 'Courier New', monospace; font-size: 12px; line-height: 1.7; overflow-x: auto; margin: 0 0 14px;">curl -H "X-Shopify-Access-Token: $SHOPIFY_ACCESS_TOKEN" \
+  "https://$SHOPIFY_STORE_URL/admin/api/2024-01/themes.json"</pre>
+
+  <p style="margin: 14px 0 8px; font-size: 11px; letter-spacing: 2px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Then prompt Claude</p>
+  <div style="background: #f0f9f8; border: 1px solid #b3dad6; padding: 14px 18px; border-radius: 6px; font-style: italic; color: #0d2137; font-size: 14px; line-height: 1.7;">
+    "Read the <code style="background: white; padding: 1px 4px; border-radius: 3px; font-style: normal;">templates/product.maggrip.json</code> from my live theme on <code style="background: white; padding: 1px 4px; border-radius: 3px; font-style: normal;">your-store.myshopify.com</code> &mdash; add a Frequently-Asked-Questions section above the reviews block, then push it back."
+  </div>
+  <p style="margin: 14px 0 0; font-size: 13px; color: #555; line-height: 1.6;">Claude pulls the file via the Asset API, edits the JSON locally, and PUTs it back. The change is live on your storefront in seconds.</p>
+</div>
+
+<!-- KEY ENDPOINTS -->
+<p style="margin: 24px 0 12px; font-size: 12px; letter-spacing: 3px; color: #c62828; text-transform: uppercase; font-weight: 700;">Useful endpoints &mdash; cheat sheet</p>
+<table style="width: 100%; border-collapse: collapse; border: 1px solid #e0e0e0; margin-bottom: 24px;">
+  <thead>
+    <tr style="background: #0d2137;">
+      <th style="padding: 12px 14px; text-align: left; font-size: 11px; letter-spacing: 2px; color: white; text-transform: uppercase;">Action</th>
+      <th style="padding: 12px 14px; text-align: left; font-size: 11px; letter-spacing: 2px; color: white; text-transform: uppercase;">Endpoint</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #0d2137; font-weight: 700;">List themes</td>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">GET /admin/api/2024-01/themes.json</td>
+    </tr>
+    <tr style="background: #fafafa;">
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #0d2137; font-weight: 700;">Read a theme file</td>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">GET /themes/{id}/assets.json?asset[key]=...</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #0d2137; font-weight: 700;">Write a theme file</td>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">PUT /themes/{id}/assets.json</td>
+    </tr>
+    <tr style="background: #fafafa;">
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #0d2137; font-weight: 700;">Update a product</td>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">PUT /admin/api/2024-01/products/{id}.json</td>
+    </tr>
+    <tr>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-size: 13px; color: #0d2137; font-weight: 700;">Upload a file</td>
+      <td style="padding: 12px 14px; border-bottom: 1px solid #e8e8e8; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">POST /admin/api/2024-01/files.json (GraphQL)</td>
+    </tr>
+    <tr style="background: #fafafa;">
+      <td style="padding: 12px 14px; font-size: 13px; color: #0d2137; font-weight: 700;">Create a page</td>
+      <td style="padding: 12px 14px; font-family: 'Courier New', monospace; font-size: 12px; color: #555;">POST /admin/api/2024-01/pages.json</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- WHAT CAN GO WRONG -->
+<p style="margin: 24px 0 12px; font-size: 12px; letter-spacing: 3px; color: #c62828; text-transform: uppercase; font-weight: 700;">Troubleshooting</p>
+<table style="width: 100%; border-collapse: separate; border-spacing: 8px; margin-bottom: 32px;">
+  <tr>
+    <td style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">401 Unauthorized</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.6;">Token typo, or you uninstalled the app. Re-check token &mdash; should start with <code style="background: white; padding: 1px 4px; border-radius: 3px;">shpat_</code>.</p>
+    </td>
+    <td style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 14px; border-radius: 6px; vertical-align: top; width: 50%;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">403 Forbidden</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.6;">Scope missing. Edit app, re-tick the scope, save, click <strong>Update install</strong>.</p>
+    </td>
+  </tr>
+  <tr>
+    <td style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 14px; border-radius: 6px; vertical-align: top;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">404 on theme file</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.6;">Wrong theme ID or wrong file key. Use <code style="background: white; padding: 1px 4px; border-radius: 3px;">/themes.json</code> to list IDs first.</p>
+    </td>
+    <td style="background: #fff5f5; border: 1px solid #fbc7c7; padding: 14px; border-radius: 6px; vertical-align: top;">
+      <p style="margin: 0; font-size: 10px; letter-spacing: 2px; color: #c62828; text-transform: uppercase; font-weight: 700;">429 Rate Limited</p>
+      <p style="margin: 6px 0 0; font-size: 12px; color: #555; line-height: 1.6;">Shopify caps at 2 req/sec REST. Add a 500ms delay between calls or move to GraphQL with bulk operations.</p>
+    </td>
+  </tr>
+</table>
+
+<!-- SECURITY -->
+<div style="background: #0d2137; padding: 24px 26px; border-radius: 8px; margin-bottom: 32px;">
+  <p style="margin: 0; font-size: 11px; letter-spacing: 4px; color: #26a69a; text-transform: uppercase; font-weight: 700;">Security checklist</p>
+  <p style="margin: 12px 0 0; font-size: 13px; color: #cfd8dc; line-height: 1.8;">
+    &bull; Token lives in <code style="background: rgba(38,166,154,0.2); padding: 1px 6px; border-radius: 3px; color: #b2dfdb;">.env</code> &mdash; never committed to git<br>
+    &bull; Add <code style="background: rgba(38,166,154,0.2); padding: 1px 6px; border-radius: 3px; color: #b2dfdb;">.env</code> to <code style="background: rgba(38,166,154,0.2); padding: 1px 6px; border-radius: 3px; color: #b2dfdb;">.gitignore</code> before the first commit<br>
+    &bull; Rotate the token if a teammate leaves &mdash; uninstall the app and re-install<br>
+    &bull; Don't grant scopes you don't actively use today &mdash; you can always add later<br>
+    &bull; Always preview theme edits in a duplicate theme before pushing to live for big changes
+  </p>
+</div>
+
+<!-- FOOTER -->
+<div style="text-align: center; padding: 30px 0; border-top: 2px solid #e8e8e8;">
+  <p style="font-size: 11px; letter-spacing: 3px; color: #999; text-transform: uppercase; margin: 0;">Profit Lab Agency</p>
+  <p style="font-size: 11px; color: #bbb; margin: 6px 0 0;">Connect Claude to Shopify &mdash; V1.0</p>
+</div>
+
+<!-- BOTTOM IG BAR -->
+<div style="text-align: center; padding: 24px 20px; background: linear-gradient(135deg, #0d2137 0%, #26a69a 100%); border-radius: 8px; margin-top: 24px;">
+  <p style="margin: 0; font-size: 12px; letter-spacing: 4px; color: rgba(255,255,255,0.85); text-transform: uppercase; font-weight: 700;">Stay in touch</p>
+  <p style="margin: 12px 0 0; font-size: 14px; color: white; line-height: 1.8;">
+    DM us if you get stuck on any of these steps<br>
+    <a href="https://www.instagram.com/mohamednassarr88/" target="_blank" rel="noopener" style="color: white; text-decoration: none; border-bottom: 1px solid white; padding-bottom: 2px; margin: 8px 12px 0; display: inline-block; font-weight: 700;">@mohamednassarr88 &mdash; Mohamed Nassar</a>
+    <span style="color: rgba(255,255,255,0.5);">&nbsp;&bull;&nbsp;</span>
+    <a href="https://www.instagram.com/growwithessam/" target="_blank" rel="noopener" style="color: white; text-decoration: none; border-bottom: 1px solid white; padding-bottom: 2px; margin: 8px 12px 0; display: inline-block; font-weight: 700;">@growwithessam &mdash; Mohamed Essam</a>
+  </p>
+</div>
+
+</body>
+</html>
